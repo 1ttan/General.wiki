@@ -5,8 +5,8 @@ https://help.onamae.com/app/answers/detail/a_id/14580<p>
 
 ## 相違点
 ### [手順5] POPサーバーの設定は以下の通りに行う。<p>
-・ユーザー名　※赤堀に確認※<p>
-・パスワード ※赤堀に確認※<p>
+・ユーザー名　※「アカウント情報管理シート（メールアドレス）」を確認※<p>
+・パスワード　※「ユーザー情報管理シート（メールアドレス）」を確認※<p>
 ・POPサーバー pop16.gmoserver.jp<p>
 ・□取得したメッセージのコピーをサーバーに残す →　**チェックを入れる**<p>
 <p>
@@ -22,3 +22,6 @@ https://webmail16.rentalserver.jp/webmail.php<p>
 ユーザー名 ※手順5と同じ※<p>
 パスワード ※手順5と同じ※<p>
 <p>
+
+## アカウント情報管理シート<p>
+https://docs.google.com/spreadsheets/d/1CsJHAEyIAKopJyfPPBeVegkvQeO6ePccgLlDdPmeaiM/edit#gid=2132624354
